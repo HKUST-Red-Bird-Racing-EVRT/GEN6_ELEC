@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'SM91501ALE'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Bourns", "SM91501ALE" (!) = "", "SOP200P1473X500-12M", "Small Outline Packages", "652-SM91501ALE", "https://www.mouser.co.uk/ProductDetail/Bourns/SM91501ALE?qs=qSfuJ%252Bfl%2Fd67nNHsx2b1iA%3D%3D", "SM91501ALE", "https://www.arrow.com/en/products/sm91501ale/bourns?region=nac", "Audio Transformers / Signal Transformers BMS xformer 2-Ch 1600V AECQ +125 C", "https://componentsearchengine.com/Datasheets/1/SM91501ALE.pdf", "5 mm"
+END_PART
+
+END.

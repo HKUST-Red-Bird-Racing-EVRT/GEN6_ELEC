@@ -1,0 +1,18 @@
+.SM91501ALE :1 ;Audio Transformers / Signal Transformers BMS xformer 2-Ch 1600V AECQ +125 C
+SOP200P1473X500-12M
+*STM T
+*NGS
+*PLB 1="PRI1_1" 2="PRI1_2" 3="PRI1_3" 4="PRI2_1" 5="PRI2_2" 6="PRI2_3" 7="SEC2_1" 8="SEC2_2" 9="SEC2_3" 10="SEC1_1" 11="SEC1_2" 12="SEC1_3"
+*MXP 12
+*DFN SM91501ALE
+~!Manufacturer_Name (Bourns)
+~!Manufacturer_Part_Number (SM91501ALE)
+~!Mouser Part Number (652-SM91501ALE)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Bourns/SM91501ALE?qs=qSfuJ%252Bfl%2Fd67nNHsx2b1iA%3D%3D)
+~!Arrow Part Number (SM91501ALE)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/sm91501ale/bourns?region=nac)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/1/SM91501ALE.pdf)
+~!Height (5mm)
+~!3D_Model (SM91501ALE)
+SM91501ALE
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 12.1!U 11.1!U 10.1!U 9.1!U 8.1!U 7.1!U 

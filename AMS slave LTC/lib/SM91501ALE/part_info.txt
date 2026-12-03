@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=SM91501ALE
+PartCategory=Transformer
+PackageCategory=Small Outline Packages
+PinCount=12
+Version=1.1
+Released=2019-12-21 07:41:37
+Downloaded=2026-12-02 18:13:42
+3D=Y

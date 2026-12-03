@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "SM91501ALE"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-12-21-07:41:37)
+    (mountForm default
+        (footprintRef "SOP200P1473X500-12M")
+        (spec "System")
+    )
+)

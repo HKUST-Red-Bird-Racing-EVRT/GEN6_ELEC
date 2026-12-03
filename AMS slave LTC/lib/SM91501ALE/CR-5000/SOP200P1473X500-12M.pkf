@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "SOP200P1473X500-12M"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "SOP200P1473X500-12M")
+        (spec "default")
+    )
+)
