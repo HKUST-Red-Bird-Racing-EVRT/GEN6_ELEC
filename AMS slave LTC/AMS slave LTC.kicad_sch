@@ -5829,6 +5829,12 @@
 		(uuid "10807a20-b43d-44fd-8b78-9fc953fca4d5")
 	)
 	(junction
+		(at 248.92 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10be24e0-5f38-470d-a472-c4e8bea1d533")
+	)
+	(junction
 		(at 232.41 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5947,12 +5953,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46a3aee6-761e-4401-ac1a-f64438fd6cdc")
-	)
-	(junction
-		(at 246.38 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4dc129e6-cc20-46ec-961a-e40fef04d8a9")
 	)
 	(junction
 		(at 232.41 142.24)
@@ -6153,12 +6153,6 @@
 		(uuid "bc5f2979-68de-4de8-b52c-fa7a4f87aead")
 	)
 	(junction
-		(at 246.38 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd6b4669-a642-446e-a902-fc873ee07ba6")
-	)
-	(junction
 		(at 137.16 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6327,16 +6321,16 @@
 		(uuid "f7da0eb6-8a40-4575-93e5-b0673dd85b7e")
 	)
 	(junction
+		(at 248.92 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f868eff1-97e2-40bb-ae96-288a062b607d")
+	)
+	(junction
 		(at 76.2 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fafd9414-a7d6-405f-acfa-d61e4c0d5f7c")
-	)
-	(junction
-		(at 246.38 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff582dc7-e062-4b5f-bbc3-45b3e22cc058")
 	)
 	(no_connect
 		(at 238.76 41.91)
@@ -7200,16 +7194,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 83.82) (xy 246.38 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "647a9b92-8d89-4d10-bef5-9a835a654e2c")
-	)
-	(wire
-		(pts
 			(xy 137.16 105.41) (xy 137.16 101.6)
 		)
 		(stroke
@@ -7250,7 +7234,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 78.74) (xy 246.38 73.66)
+			(xy 248.92 73.66) (xy 248.92 83.82)
 		)
 		(stroke
 			(width 0)
@@ -7350,7 +7334,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 68.58) (xy 238.76 68.58)
+			(xy 248.92 68.58) (xy 238.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -7587,6 +7571,16 @@
 			(type default)
 		)
 		(uuid "8f145588-056a-49d0-9ad9-ed788b71bd33")
+	)
+	(wire
+		(pts
+			(xy 248.92 83.82) (xy 246.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904edf85-2a5b-47b3-a2c9-424c332485c7")
 	)
 	(wire
 		(pts
@@ -8150,7 +8144,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 73.66) (xy 246.38 68.58)
+			(xy 248.92 73.66) (xy 248.92 68.58)
 		)
 		(stroke
 			(width 0)
@@ -8327,6 +8321,16 @@
 			(type default)
 		)
 		(uuid "e2f0d5a0-7c0c-4df4-b94a-9ea785d0feea")
+	)
+	(wire
+		(pts
+			(xy 248.92 73.66) (xy 246.38 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e2236b-a0a5-45e1-8642-c3c415856282")
 	)
 	(wire
 		(pts
@@ -14065,7 +14069,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 83.82 90)
+		(at 256.54 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14076,7 +14080,7 @@
 		(fields_autoplaced yes)
 		(uuid "578d1372-4a47-4254-8e83-c6ff3732a494")
 		(property "Reference" "#PWR010"
-			(at 260.35 83.82 0)
+			(at 262.89 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14087,7 +14091,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 83.8199 90)
+			(at 260.35 83.8199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14098,7 +14102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 83.82 0)
+			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14109,7 +14113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 83.82 0)
+			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14120,7 +14124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 83.82 0)
+			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16586,6 +16590,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e0de9c3-21af-4e80-89b9-e7ecae5b5961")
+		(property "Reference" "#PWR013"
+			(at 252.73 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b976a05-6c82-455f-a010-5618f577d20f")
+		)
+		(instances
+			(project "AMS slave LTC"
+				(path "/ee48f408-f540-4931-ba30-8aa819caca6e"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 132.08 55.88 90)
 		(unit 1)
@@ -17488,85 +17571,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 242.57 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "99bcbc3d-7a91-48ac-9df0-9df014186551")
-		(property "Reference" "C8"
-			(at 246.634 77.5783 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2uF"
-			(at 246.634 80.1183 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "RMC_Capacitor:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder_L"
-			(at 246.38 77.7748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 242.57 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe700f6a-28ce-4e59-8124-c7a0da585c54")
-		)
-		(pin "2"
-			(uuid "e07526fa-62da-4f20-acf2-7e0b86f1fa01")
-		)
-		(instances
-			(project "AMS slave LTC"
-				(path "/ee48f408-f540-4931-ba30-8aa819caca6e"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 22.86 133.35 0)
 		(unit 1)
@@ -18361,6 +18365,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 242.57 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa552a14-f0e3-4ba8-9c53-668753727adf")
+		(property "Reference" "C8"
+			(at 246.634 77.5783 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 246.634 80.1183 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RMC_Capacitor:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder_L"
+			(at 246.38 77.7748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 242.57 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "741f008c-ffe3-4324-ad61-985aabfb7dc8")
+		)
+		(pin "2"
+			(uuid "0fdfed98-4e2f-4bb4-b7d4-7b963896c127")
+		)
+		(instances
+			(project "AMS slave LTC"
+				(path "/ee48f408-f540-4931-ba30-8aa819caca6e"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 132.08 44.45 90)
 		(unit 1)
@@ -18441,7 +18524,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 250.19 83.82 0)
+		(at 252.73 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18451,7 +18534,7 @@
 		(dnp no)
 		(uuid "abb4c031-1e87-4fbd-a036-7af697b5e550")
 		(property "Reference" "D1"
-			(at 250.19 81.28 0)
+			(at 252.73 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18461,7 +18544,7 @@
 			)
 		)
 		(property "Value" "SS34F"
-			(at 250.19 86.36 0)
+			(at 252.73 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18471,7 +18554,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 250.19 83.82 0)
+			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18482,7 +18565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 83.82 0)
+			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18493,7 +18576,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 250.19 83.82 0)
+			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18504,7 +18587,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 250.19 83.82 0)
+			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18515,7 +18598,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 250.19 83.82 0)
+			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
