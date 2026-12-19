@@ -10945,6 +10945,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11031,6 +11037,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D9")
 					(unit 1)
 				)
@@ -11136,6 +11148,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D13")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11213,6 +11231,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C17")
 					(unit 1)
 				)
@@ -11295,6 +11319,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11370,6 +11400,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "F2")
 					(unit 1)
 				)
@@ -11455,6 +11491,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11534,6 +11576,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RLED12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11609,6 +11657,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED4")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED4")
 					(unit 1)
 				)
@@ -11694,6 +11748,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D18")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11770,6 +11830,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL10")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL10")
 					(unit 1)
 				)
@@ -11853,6 +11919,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R14")
 					(unit 1)
 				)
@@ -11943,6 +12015,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q10")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12022,6 +12100,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "F1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12097,6 +12181,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT10")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT10")
 					(unit 1)
 				)
@@ -12182,6 +12272,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R48")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12256,6 +12352,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR066")
 					(unit 1)
 				)
@@ -12341,6 +12443,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C27")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12419,6 +12527,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12493,6 +12607,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR043")
 					(unit 1)
 				)
@@ -12587,6 +12707,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D33")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12663,6 +12789,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Rx2")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Rx2")
 					(unit 1)
 				)
@@ -12766,6 +12898,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "J4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -12843,6 +12981,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Cx3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Cx3")
 					(unit 1)
 				)
@@ -12941,6 +13085,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "J6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13017,6 +13167,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R43")
 					(unit 1)
 				)
@@ -13111,6 +13267,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D34")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13185,6 +13347,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#FLG03")
 					(unit 1)
 				)
@@ -13270,6 +13438,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D30")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13345,6 +13519,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED11")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED11")
 					(unit 1)
 				)
@@ -13433,6 +13613,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13514,6 +13700,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R33")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13590,6 +13782,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R17")
 					(unit 1)
 				)
@@ -13675,6 +13873,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D29")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13752,6 +13956,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C19")
 					(unit 1)
 				)
@@ -13839,6 +14049,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Cf1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -13916,6 +14132,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D16")
 					(unit 1)
 				)
@@ -14001,6 +14223,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14082,6 +14310,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R47")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14157,6 +14391,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT7")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT7")
 					(unit 1)
 				)
@@ -14251,6 +14491,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D22")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14331,6 +14577,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R42")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14407,6 +14659,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R27")
 					(unit 1)
 				)
@@ -14492,6 +14750,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D31")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14566,6 +14830,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR048")
 					(unit 1)
 				)
@@ -14648,6 +14918,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14724,6 +15000,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL13")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL13")
 					(unit 1)
 				)
@@ -14809,6 +15091,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R34")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -14884,6 +15172,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT14")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT14")
 					(unit 1)
 				)
@@ -14978,6 +15272,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D23")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15064,6 +15364,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D35")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D35")
 					(unit 1)
 				)
@@ -15158,6 +15464,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D11")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15236,6 +15548,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "CAP3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "CAP3")
 					(unit 1)
 				)
@@ -15321,6 +15639,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15397,6 +15721,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R45")
 					(unit 1)
 				)
@@ -15502,6 +15832,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D38")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15583,6 +15919,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15659,6 +16001,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL14")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL14")
 					(unit 1)
 				)
@@ -15753,6 +16101,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D32")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15830,6 +16184,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R25")
 					(unit 1)
 				)
@@ -15917,6 +16277,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "CAP2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -15994,6 +16360,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R31")
 					(unit 1)
 				)
@@ -16088,6 +16460,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16165,6 +16543,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D17")
 					(unit 1)
 				)
@@ -16252,6 +16636,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "CAP1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16329,6 +16719,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C16")
 					(unit 1)
 				)
@@ -16423,6 +16819,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D36")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16498,6 +16900,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT1")
 					(unit 1)
 				)
@@ -16583,6 +16991,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16662,6 +17076,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R16")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16735,6 +17155,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR060")
 					(unit 1)
 				)
@@ -16823,6 +17249,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -16899,6 +17331,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Rf3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Rf3")
 					(unit 1)
 				)
@@ -16984,6 +17422,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17065,6 +17509,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17139,6 +17589,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR062")
 					(unit 1)
 				)
@@ -17224,6 +17680,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17298,6 +17760,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR046")
 					(unit 1)
 				)
@@ -17378,6 +17846,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R15")
 					(unit 1)
 				)
@@ -17463,6 +17937,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C30")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17542,6 +18022,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RLED9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17616,6 +18102,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR064")
 					(unit 1)
 				)
@@ -17704,6 +18196,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q15")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17779,6 +18277,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT12")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT12")
 					(unit 1)
 				)
@@ -17867,6 +18371,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -17944,6 +18454,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D20")
 					(unit 1)
 				)
@@ -18029,6 +18545,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18106,6 +18628,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C14")
 					(unit 1)
 				)
@@ -18194,6 +18722,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18271,6 +18805,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL1")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL1")
 					(unit 1)
 				)
@@ -18358,6 +18898,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Cf3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18437,6 +18983,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "BT2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18512,6 +19064,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED6")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED6")
 					(unit 1)
 				)
@@ -18597,6 +19155,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C23")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18671,6 +19235,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR061")
 					(unit 1)
 				)
@@ -18754,6 +19324,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R37")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18829,6 +19405,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED10")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED10")
 					(unit 1)
 				)
@@ -18917,6 +19499,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -18994,6 +19582,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Cx1")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Cx1")
 					(unit 1)
 				)
@@ -19079,6 +19673,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19158,6 +19758,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "BT5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19233,6 +19839,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR047")
 					(unit 1)
 				)
@@ -19342,6 +19954,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D21")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19416,6 +20034,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR053")
 					(unit 1)
 				)
@@ -19500,6 +20124,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19578,6 +20208,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19652,6 +20288,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR042")
 					(unit 1)
 				)
@@ -19735,6 +20377,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RLED7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -19809,6 +20457,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR057")
 					(unit 1)
 				)
@@ -19890,6 +20544,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL8")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL8")
 					(unit 1)
 				)
@@ -19978,6 +20638,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20053,6 +20719,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR056")
 					(unit 1)
 				)
@@ -20158,6 +20830,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D37")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20233,6 +20911,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED3")
 					(unit 1)
 				)
@@ -20317,6 +21001,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20396,6 +21086,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R39")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20470,6 +21166,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -20564,6 +21266,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D26")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20645,6 +21353,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D27")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20722,6 +21436,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R50")
 					(unit 1)
 				)
@@ -20827,6 +21547,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D39")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -20904,6 +21630,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Rf2")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Rf2")
 					(unit 1)
 				)
@@ -21116,6 +21848,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "U4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21197,6 +21935,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21272,6 +22016,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT3")
 					(unit 1)
 				)
@@ -21357,6 +22107,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21435,6 +22191,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21509,6 +22271,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR059")
 					(unit 1)
 				)
@@ -21597,6 +22365,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21672,6 +22446,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED8")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED8")
 					(unit 1)
 				)
@@ -21754,6 +22534,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -21830,6 +22616,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R26")
 					(unit 1)
 				)
@@ -21935,6 +22727,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D14")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22012,6 +22810,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C22")
 					(unit 1)
 				)
@@ -22100,6 +22904,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22175,6 +22985,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT8")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT8")
 					(unit 1)
 				)
@@ -22256,6 +23072,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C15")
 					(unit 1)
 				)
@@ -22350,6 +23172,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D10")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22434,6 +23262,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22509,6 +23343,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT9")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT9")
 					(unit 1)
 				)
@@ -22594,6 +23434,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C18")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22671,6 +23517,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R20")
 					(unit 1)
 				)
@@ -22756,6 +23608,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C20")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22830,6 +23688,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR050")
 					(unit 1)
 				)
@@ -22915,6 +23779,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C25")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -22996,6 +23866,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R22")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23071,6 +23947,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT13")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT13")
 					(unit 1)
 				)
@@ -23156,6 +24038,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C29")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23231,6 +24119,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R40")
 					(unit 1)
 				)
@@ -23318,6 +24212,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBOOT1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23395,6 +24295,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D5")
 					(unit 1)
 				)
@@ -23478,6 +24384,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RLED5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23557,6 +24469,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "F5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23632,6 +24550,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED1")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED1")
 					(unit 1)
 				)
@@ -23737,6 +24661,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D15")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23812,6 +24742,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT6")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT6")
 					(unit 1)
 				)
@@ -23896,6 +24832,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R29")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -23974,6 +24916,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R49")
 					(unit 1)
 				)
@@ -24068,6 +25016,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D25")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24145,6 +25099,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R35")
 					(unit 1)
 				)
@@ -24250,6 +25210,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D40")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24327,6 +25293,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C21")
 					(unit 1)
 				)
@@ -24412,6 +25384,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "C24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24486,6 +25464,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR052")
 					(unit 1)
 				)
@@ -24571,6 +25555,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24652,6 +25642,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R32")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24729,6 +25725,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D4")
 					(unit 1)
 				)
@@ -24837,6 +25839,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D12")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -24912,6 +25920,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R38")
 					(unit 1)
 				)
@@ -24994,6 +26008,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25070,6 +26090,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R41")
 					(unit 1)
 				)
@@ -25157,6 +26183,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Cf2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25232,6 +26264,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R36")
 					(unit 1)
 				)
@@ -25312,6 +26350,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R18")
 					(unit 1)
 				)
@@ -25397,6 +26441,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBOOT2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25476,6 +26526,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R23")
 					(unit 1)
 				)
@@ -25564,6 +26620,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q13")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25638,6 +26700,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#FLG04")
 					(unit 1)
 				)
@@ -25722,6 +26790,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Rx1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25797,6 +26871,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT11")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT11")
 					(unit 1)
 				)
@@ -25882,6 +26962,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R21")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -25959,6 +27045,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RBAL9")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RBAL9")
 					(unit 1)
 				)
@@ -26044,6 +27136,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Cx2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26121,6 +27219,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "D19")
 					(unit 1)
 				)
@@ -26209,6 +27313,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26285,6 +27395,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "Rf1")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "Rf1")
 					(unit 1)
 				)
@@ -26375,6 +27491,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "U5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26454,6 +27576,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RLED14")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26528,6 +27656,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR058")
 					(unit 1)
 				)
@@ -26614,6 +27748,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R46")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26689,6 +27829,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED2")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED2")
 					(unit 1)
 				)
@@ -26772,6 +27918,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "F4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -26849,6 +28001,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "C26")
 					(unit 1)
 				)
@@ -26949,6 +28107,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "J5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27024,6 +28188,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "F3")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "F3")
 					(unit 1)
 				)
@@ -27112,6 +28282,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27186,6 +28362,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR065")
 					(unit 1)
 				)
@@ -27291,6 +28473,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "D41")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27366,6 +28554,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "RLED13")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "RLED13")
 					(unit 1)
 				)
@@ -27446,6 +28640,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "R44")
 					(unit 1)
 				)
@@ -27534,6 +28734,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Q14")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27609,6 +28815,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "BT4")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "BT4")
 					(unit 1)
 				)
@@ -27693,6 +28905,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "R30")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27767,6 +28985,12 @@
 		(instances
 			(project "AMS_SLAVE_TEST"
 				(path "/0a263d07-f3a9-4a51-855b-becd93d0291e/367b2cdc-9ca6-4f4b-81cc-f3fe1b311664"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
 					(reference "#PWR041")
 					(unit 1)
 				)
@@ -27851,6 +29075,12 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "Rx3")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -27931,6 +29161,18 @@
 					(unit 1)
 				)
 			)
+			(project "cell monitoring"
+				(path "/bc1cc079-d48a-45e4-ae1d-f018fc8b4292"
+					(reference "RBAL11")
+					(unit 1)
+				)
+			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

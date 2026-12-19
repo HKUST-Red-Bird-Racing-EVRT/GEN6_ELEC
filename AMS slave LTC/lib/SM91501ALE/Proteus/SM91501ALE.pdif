@@ -1,0 +1,170 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "SM91501ALE"
+   (description "Audio Transformers / Signal Transformers BMS xformer 2-Ch 1600V AECQ +125 C")
+   (family "XFR")
+   (package "SOP200P1473X500-12M")
+   (attribute "Datasheet Link" "https://componentsearchengine.com/Datasheets/1/SM91501ALE.pdf")
+   (attribute "Geometry.Height" "5mm")
+   (attribute "Manufacturer_Name" "Bourns")
+   (attribute "Manufacturer_Part_Number" "SM91501ALE")
+   (attribute "Mouser Part Number" "652-SM91501ALE")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/SM91501ALE?qs=qSfuJ%252Bfl%2Fd67nNHsx2b1iA%3D%3D")
+   (attribute "Arrow Part Number" "SM91501ALE")
+   (attribute "Arrow Price/Stock" "https://www.arrow.com/en/products/sm91501ale/bourns?region=nac")
+   (gate
+    (symbol "SM91501ALE")
+    (pin "PRI1_1" 1 PS)
+    (pin "PRI1_2" 2 PS)
+    (pin "PRI1_3" 3 PS)
+    (pin "PRI2_1" 4 PS)
+    (pin "PRI2_2" 5 PS)
+    (pin "PRI2_3" 6 PS)
+    (pin "SEC1_3" 12 PS)
+    (pin "SEC1_2" 11 PS)
+    (pin "SEC1_1" 10 PS)
+    (pin "SEC2_3" 9 PS)
+    (pin "SEC2_2" 8 PS)
+    (pin "SEC2_1" 7 PS)
+   )
+  )
+  (symbol "SM91501ALE"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1100 100) (pt 1100 -600) (pt 200 -600) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "SOP200P1473X500-12M"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -8.55 8.03)
+      (pt 8.55 8.03)
+      (pt 8.55 -8.03)
+      (pt -8.55 -8.03)
+      (pt -8.55 8.03))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.84 7.405)
+      (pt 5.84 7.405)
+      (pt 5.84 -7.405)
+      (pt -5.84 -7.405)
+      (pt -5.84 7.405))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -5.84 5.405)
+      (pt -3.84 7.405))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -5.49 7.405)
+      (pt 5.49 7.405)
+      (pt 5.49 -7.405)
+      (pt -5.49 -7.405)
+      (pt -5.49 7.405))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -8.05 5.775)
+      (pt -5.84 5.775))))
+   (leg 1 (pt -6.945 5) (padstack 0))
+   (leg 2 (pt -6.945 3) (padstack 0))
+   (leg 3 (pt -6.945 1) (padstack 0))
+   (leg 4 (pt -6.945 -1) (padstack 0))
+   (leg 5 (pt -6.945 -3) (padstack 0))
+   (leg 6 (pt -6.945 -5) (padstack 0))
+   (leg 7 (pt 6.945 -5) (padstack 0))
+   (leg 8 (pt 6.945 -3) (padstack 0))
+   (leg 9 (pt 6.945 -1) (padstack 0))
+   (leg 10 (pt 6.945 1) (padstack 0))
+   (leg 11 (pt 6.945 3) (padstack 0))
+   (leg 12 (pt 6.945 5) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.85 2.21 0 0 0))
+   )
+   (model "SM91501ALE.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)
