@@ -3,4 +3,5 @@
 	(lib (name "LT8631") (type "KiCad") (uri "${KIPRJMOD}/lib/LT8631.pretty/LT8631.kicad_sym") (options "") (descr ""))
 	(lib (name "LTC6812-1") (type "KiCad") (uri "${KIPRJMOD}/lib/LTC6812-1.pretty/LTC6812-1.kicad_sym") (options "") (descr ""))
 	(lib (name "SM91501") (type "KiCad") (uri "${KIPRJMOD}/lib/SM91501.pretty/SM91501.kicad_sym") (options "") (descr ""))
+	(lib (name "LM5164") (type "KiCad") (uri "${KIPRJMOD}/lib/ul_LM5164DDAR/KiCADv6/2026-12-28_14-49-15.kicad_sym") (options "") (descr ""))
 )

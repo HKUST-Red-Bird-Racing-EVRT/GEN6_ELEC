@@ -3,4 +3,5 @@
 	(lib (name "LTC6812-1") (type "KiCad") (uri "${KIPRJMOD}/lib/LTC6812-1.pretty") (options "") (descr ""))
 	(lib (name "LT8631") (type "KiCad") (uri "${KIPRJMOD}/lib/LT8631.pretty") (options "") (descr ""))
 	(lib (name "SM91501") (type "KiCad") (uri "${KIPRJMOD}/lib/SM91501.pretty") (options "") (descr ""))
+	(lib (name "LM5164") (type "KiCad") (uri "${KIPRJMOD}/lib/ul_LM5164DDAR/KiCADv6/footprints.pretty") (options "") (descr ""))
 )
